@@ -15,7 +15,8 @@ import './App.css'
 // import { MoveZeros } from '../finished/MoveZerosToEnd'
 // import { LongestConsecutiveSequence } from '../finished/LongestConsecutiveSequence'
 // import { scoreOfParentheses_stack } from '../segundoIA/scoreParentheses'
-import { minSubarrayLength } from '../segundoIA/minSubarrayLength'
+// import { minSubarrayLength } from '../segundoIA/minSubarrayLength'
+import { mangoWays } from '../segundoIA/mangoWays'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -88,7 +89,11 @@ function App() {
   // console.log(scoreOfParentheses_stack("(()())"));
 
   // 2)
-  console.log(minSubarrayLength(5, [1, 13, 5, 8, 2]));
+  // console.log(minSubarrayLength(5, [1, 13, 5, 8, 2]));
+
+  // 3)
+  console.log(mangoWays(4, [2, 1, 6, 4]));
+  console.log(mangoWays(3, [1, 2, 3]));
 
   return (
     <>

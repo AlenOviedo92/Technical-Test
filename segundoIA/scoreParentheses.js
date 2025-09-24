@@ -11,7 +11,7 @@ export function scoreOfParentheses_stack(s) {
                                         // si v === 0, el paréntesis estaba vacío "()"
         const w = Math.max(2 * v, 1);   // Calcula el score del bloque
                                         // Implementación de la regla: "()" → 1, "(A)" → 2*score(A)
-        stack[stack.length - 1] += w;
+        stack[stack.length - 1] += w;   // stack[stack.length - 1] accede al último valor de la pila y le suma w
       }
   }
 
