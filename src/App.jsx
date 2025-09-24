@@ -14,7 +14,8 @@ import './App.css'
 // import { isValidate } from '../finished/ValidateParentheses'
 // import { MoveZeros } from '../finished/MoveZerosToEnd'
 // import { LongestConsecutiveSequence } from '../finished/LongestConsecutiveSequence'
-import { scoreOfParentheses_stack } from '../segundoIA/scoreParentheses'
+// import { scoreOfParentheses_stack } from '../segundoIA/scoreParentheses'
+import { minSubarrayLength } from '../segundoIA/minSubarrayLength'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -80,10 +81,14 @@ function App() {
   // console.log(LongestConsecutiveSequence([0,3,7,2,5,8,4,6,0,1]));
 
   //SEGUNDO IA
-  console.log(scoreOfParentheses_stack("(()(()))"));
-  console.log(scoreOfParentheses_stack("()()"));
-  console.log(scoreOfParentheses_stack("()"));
-  console.log(scoreOfParentheses_stack("(()())"));
+  // 1)
+  // console.log(scoreOfParentheses_stack("(()(()))"));
+  // console.log(scoreOfParentheses_stack("()()"));
+  // console.log(scoreOfParentheses_stack("()"));
+  // console.log(scoreOfParentheses_stack("(()())"));
+
+  // 2)
+  console.log(minSubarrayLength(5, [1, 13, 5, 8, 2]));
 
   return (
     <>
