@@ -23,7 +23,7 @@ export function minSubarrayLength(n, arr) {
   // Defino lasMin y lastMax para guardar las últimas posiciones(índices) donde vimos un max y un min
   let lastMin = -1;
   let lastMax = -1;
-  let smallestLength = Infinity;                            // Para guardar la longitud mínima encontrada
+  let smallestLength = Infinity;                            // Para guardar la longitud mínima encontrada, inicializo smallestLength en un número infinitamente grande
 
   for(let i = 0; i < n; i++) {
     if(arr[i] === min) {

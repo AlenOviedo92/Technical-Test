@@ -94,6 +94,7 @@ function App() {
   // 3)
   console.log(mangoWays(4, [2, 1, 6, 4]));
   console.log(mangoWays(3, [1, 2, 3]));
+  console.log(mangoWays(5, [5, 5, 5, 5, 5]));
 
   return (
     <>
